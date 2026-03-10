@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Card</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #c1d5e9d7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card{
+            background-color:#ffffff ;
+            border-radius: 15px;
+            width: 350px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            animation: fadeln 1s ease forwards;
+        }
+        .card img{
+            width: 120px;
+            height: 120px;
+            border:3px solid #e3f2fd;
+            object-fit: cover;
+            animation: popln 1s ease forwards;
+            border-radius:5px ;
+        }
+        .card h2{
+            margin: 15px 0 5px 0;
+            font-size: 22px;
+            color: #1a237e;
+        }
+        .card h4{
+            margin:0 0 15px 0;
+            font-weight: normal;
+            color:#546e7a;
+        }
+        .card p{
+            font-size: 14px;
+            color:#455a64;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .skills{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap:8px;
+            margin-bottom: 20px;
+        }
+        .skills span{
+            background-color:  #e3f2fd;
+            color: #1565c0;
+            padding: 5px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            transition: transform 0.5s,background-color 0.3s;
+            cursor: default;
+        }
+        .skills span:hover{
+            transform: scale(1.1);
+            background-color:#bbdefb ;
+        }
+        .btns{
+            display: flex;
+            justify-content: center;
+            gap:25px;
+            margin-bottom: 15px;
+        }
+        .btns button{
+            padding:8px 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            color:white;
+            transition: transform 0.3s,background-color 0.3s;
+        }
+      
+      .btn-contact{
+           background-color: #1976D2;
+           color:#ffffff;
+       }
+
+      .btn-contact:hover{
+         background-color: #1565C0;
+      }
+      .btn-cv{
+    background-color: #1976D2;
+    color:#ffffff;
+  }
+
+     .btn-cv:hover{
+    background-color: #1565C0;
+   }
+    .footer{
+    display:flex;
+    justify-content:space-between;
+    font-size: 12px;
+    color:#37474f;
+    margin-top: 10px;
+
+}
+@keyframes fadeln{
+    from{opacity:0;transform:translateY(50px)}
+    to{opacity:1;transform:translateY(0)}
+
+}
+@keyframes popln{
+    from{transform: scale(2);}
+    to{transform: scale(1);}
+}
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="am.jpg" alt="My Photo">
+        <h2>Priyanka</h2>
+        <h4>Computer Science</h4>
+        <p>I am a Computer Science student from EWIT.Learning about new technologies always fascinates me.I aspire to built new tech which helps solving day to day problems.</p>
+        <div class="skills">
+            <span>Python Programming</span>
+            <span>C</span>
+            <span>Google CLoud Computing</span>
+            <span>Java</span>
+            <span>C++</span>
+            <span>Machine Learning</span>
+        </div>
+        <div class="btns">
+            <button class="btn-contact">Contact Me</button>
+            <button class="btn-cv">Download CV</button>
+        </div>
+        <div class="footer">
+            <span>Location:Bengalore</span>
+            <span>Experience:Fresher</span>
+            
+        </div>
+    </div>
+</body>
+</html>
